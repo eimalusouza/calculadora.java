@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculadora" aria-label="Calculadora">
+    <div class="visor">
+      <div class="historico" id="historico" aria-hidden="true"></div>
+      <div class="resultado" id="resultado" aria-live="polite">0</div>
+    </div>
+
+    <div class="teclas">
+      <button class="tecla funcao" data-acao="limpar">C</button>
+      <button class="tecla funcao" data-acao="apagar" aria-label="Apagar">⌫</button>
+      <button class="tecla funcao" data-acao="sinal" aria-label="Inverter sinal">±</button>
+      <button class="tecla operador" data-op="/" aria-label="Dividir">÷</button>
+
+      <button class="tecla" data-num="7">7</button>
+      <button class="tecla" data-num="8">8</button>
+      <button class="tecla" data-num="9">9</button>
+      <button class="tecla operador" data-op="*" aria-label="Multiplicar">×</button>
+
+      <button class="tecla" data-num="4">4</button>
+      <button class="tecla" data-num="5">5</button>
+      <button class="tecla" data-num="6">6</button>
+      <button class="tecla operador" data-op="-" aria-label="Subtrair">−</button>
+
+      <button class="tecla" data-num="1">1</button>
+      <button class="tecla" data-num="2">2</button>
+      <button class="tecla" data-num="3">3</button>
+      <button class="tecla operador" data-op="+" aria-label="Somar">+</button>
+
+      <button class="tecla zero" data-num="0">0</button>
+      <button class="tecla" data-acao="virgula" aria-label="Vírgula">,</button>
+      <button class="tecla igual" data-acao="igual" aria-label="Igual">=</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
